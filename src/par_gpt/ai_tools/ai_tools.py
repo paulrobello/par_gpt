@@ -499,7 +499,7 @@ def ai_joke(subject: str | None = None) -> str:
         },
         {"role": "user", "content": prompt or "anything"},
     ]
-    return str(chat_model.invoke(messages, config=llm_run_manager.get_runnable_config(chat_model.name)).content)
+    return chat_model.invoke(messages, config=llm_run_manager.get_runnable_config(chat_model.name)).text
 
 
 REPO_ORDER_BY = Literal["created", "updated", "pushed", "full_name"]

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.1] - 2026-11-30
+
 ### Added
 - Test suite (74+ tests) covering AI tools, utils, managers, and the repo subsystem; tests now run via `make test` and are included in `make checkall`.
 - `CHANGELOG.md` and `CONTRIBUTING.md`.
@@ -14,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Consolidated environment-variable reference table in README.
 
 ### Changed
+- Direct OpenAI light mode and helper tools use GPT-6 Luna; Responses output is rendered as plain text.
 - Python version requirement tightened to `>=3.12,<3.15` across pyproject.toml, ruff, pyright, README, and CLAUDE.md (3.13 recommended).
 - `utils.py` consolidated into a `utils/` package with lazy-loaded submodules (ARC-001).
 - Lazy-import manager hardened to a thread-safe singleton (ARC-002/003).

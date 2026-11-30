@@ -2412,7 +2412,7 @@ wheels = [
 
 [[package]]
 name = "par-ai-core"
-version = "0.5.9"
+version = "0.5.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -2430,9 +2430,9 @@ dependencies = [
     { name = "rich" },
     { name = "tiktoken" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6c/7a/9823b707eedcd9f8842455ebf578c2d05a08d50577b1e4af961028fd94e5/par_ai_core-0.5.9.tar.gz", hash = "sha256:c5d19379a2c3330dbf25ee52ddfaa1e596343f6d92a6d0fb27d88ad8b416c9c8", size = 66087, upload-time = "2026-07-10T18:48:08.425Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/1d/a82a79c8a41a5f20fbac8bc2af07e110650f959ecbb36a02131d0cae1de0/par_ai_core-0.5.11.tar.gz", hash = "sha256:4779b37f44bae4b27b501119965309fe12fc718e00a2eca5a3baed8131ac2353", size = 66315, upload-time = "2026-11-30T18:52:26.298Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ed/32/7f74656c722ecf13e0d2ccc1ee742990136eb824f4ee71d32cc627c924c1/par_ai_core-0.5.9-py3-none-any.whl", hash = "sha256:2dd58db46ee61899828773b02a85cf439feb54c9be4702919dbe5330acf956be", size = 76943, upload-time = "2026-07-10T18:48:07.02Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/51/38d923b8c435a0a0f38dd28d8de65c989972ceeafd5fb36e5da483bffb3b/par_ai_core-0.5.11-py3-none-any.whl", hash = "sha256:d6129436f1c678970472725e310eb02b87a22a0602c6d6331e63cde738eebdbe", size = 77223, upload-time = "2026-11-30T18:52:24.918Z" },
 ]
 
 [[package]]
@@ -2548,7 +2548,7 @@ requires-dist = [
     { name = "opencv-python", specifier = ">=5.1.0.95" },
     { name = "orjson", specifier = ">=3.13.0" },
     { name = "pandas", specifier = ">=3.1.1" },
-    { name = "par-ai-core", specifier = ">=0.5.9" },
+    { name = "par-ai-core", specifier = ">=0.5.11" },
     { name = "pathspec", specifier = ">=1.1.1" },
     { name = "prompt-toolkit", specifier = ">=3.0.53" },
     { name = "pyautogui", specifier = ">=0.9.54" },

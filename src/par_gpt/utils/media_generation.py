@@ -59,17 +59,15 @@ def image_gen_dali(
 
     if upgrade_prompt:
         chat = upgrade_prompt.build_chat_model()
-        prompt = str(
-            chat.invoke(
-                [
-                    (
-                        "system",
-                        "Generate a detailed prompt under 800 chars in order to generate an image based on the users description. Only return the updated prompt. Do not include any intro or explanation.",
-                    ),
-                    ("user", prompt),
-                ]
-            ).content
-        )
+        prompt = chat.invoke(
+            [
+                (
+                    "system",
+                    "Generate a detailed prompt under 800 chars in order to generate an image based on the users description. Only return the updated prompt. Do not include any intro or explanation.",
+                ),
+                ("user", prompt),
+            ]
+        ).text
         console_err.print(prompt)
     img_gen = DallEAPIWrapper()
     img_gen.model_name = model_name

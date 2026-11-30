@@ -119,7 +119,7 @@ def summarize_for_tts_llm(text: str, llm_config: LlmConfig | None = None) -> str
         [("system", system_prompt), ("user", text)], config=llm_run_manager.get_runnable_config(chat_model.name)
     )
 
-    return str(response.content).strip()
+    return response.text.strip()
 
 
 class TTSProvider(StrEnum):

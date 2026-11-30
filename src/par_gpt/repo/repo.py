@@ -233,9 +233,9 @@ class GitRepo:
 
         try:
             chat_model = self.llm_config.build_chat_model()
-            commit_message = str(
-                chat_model.invoke(messages, config=llm_run_manager.get_runnable_config(chat_model.name)).content
-            )
+            commit_message = chat_model.invoke(
+                messages, config=llm_run_manager.get_runnable_config(chat_model.name)
+            ).text
         except Exception as e:
             self.console.print(f"[bold red]Failed to generate commit message: {type(e).__name__}: {e}")
             commit_message = ""

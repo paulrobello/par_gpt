@@ -93,7 +93,7 @@ dependencies = [
     "cryptography>=50.0.2",
     "pydantic-settings>=2.16.3",
     "langchain-classic>=1.0.8",
-    "par-ai-core>=0.5.9",
+    "par-ai-core>=0.5.11",
 ]
 packages = [
     "src/par_gpt",

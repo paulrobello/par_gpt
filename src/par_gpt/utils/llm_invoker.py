@@ -97,7 +97,7 @@ class LLMInvoker:
             Text content from the model response.
         """
         result = self.invoke(messages, **kwargs)
-        return str(result.content) if hasattr(result, "content") else ""
+        return result.text
 
 
 # Convenience function for simple invocations
