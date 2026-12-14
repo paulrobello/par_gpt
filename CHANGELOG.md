@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Install the dependencies required for direct YouTube captions and transcript-enriched search.
+
 ## [0.15.1] - 2026-11-30
 
 ### Added
